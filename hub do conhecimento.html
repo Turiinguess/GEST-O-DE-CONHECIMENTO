@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu - GC</title>
+  <link rel="stylesheet" href="./por dentro.css">
+</head>
+<body>
+
+
+  <!-- Topo -->
+  <header class="top-bar">
+    <div class="overlay" id="overlay"></div>
+    <div class="hamburger" id="openMenu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </header>
+
+  <!-- Menu -->
+<nav class="side-menu" id="sideMenu">
+  <button class="menu-item active" onclick="setActive(this)">
+    <a href="./home.html" target="_self"><img src="./assets/house.png" class="frame-image"></a>
+  </button>
+  <button class="menu-item" onclick="setActive(this)">
+    <a href="./hub do conhecimento.html" target="_self"><img src="./assets/white-book.png" class="frame-image"></a>
+  </button>
+  <button class="menu-item" onclick="setActive(this)">
+    <a href="./configurações.html" target="_self"><img src="./assets/big-gear.png" class="frame-image"></a>
+  </button>
+
+  <button class="menu-item logout" onclick="setActive(this)">
+    <a href="./index.html" target="_self"><img src="./assets/exit-door.png" class="frame-image"></a>
+  </button>
+</nav>
+
+
+  <!-- Conteúdo principal -->
+  <main class="home">
+    <!-- GRID DE SETORES -->
+   <section class="section">
+  <div class="menu-grid">
+
+    <a href="./HUB/geral.html" class="menu-card">
+      <div class="icon-box">
+        <img src="./assets/1. Geral da Empresa.png" class="frame-image">
+      </div>
+      <span>GUIA DA EMPRESA</span>
+    </a>
+
+    <a href="./HUB/governanca.html" class="menu-card">
+      <div class="icon-box">
+        <img src="./assets/2. Governança.png" class="frame-image">
+      </div>
+      <span>GOVERNANÇA</span>
+    </a>
+
+    <a href="./HUB/recepcao.html" class="menu-card">
+      <div class="icon-box">
+        <img src="./assets/3. Recepção.png" class="frame-image">
+      </div>
+      <span>RECEPÇÃO</span>
+    </a>
+
+    <a href="./HUB/eventos.html" class="menu-card">
+      <div class="icon-box">
+        <img src="./assets/4. Eventos.png" class="frame-image">
+      </div>
+      <span>EVENTOS</span>
+    </a>
+
+    <a href="./HUB/ab.html" class="menu-card">
+      <div class="icon-box">
+        <img src="./assets/5. A&b.png" class="frame-image">
+      </div>
+      <span>A&amp;B</span>
+    </a>
+
+    <a href="./HUB/reservas.html" class="menu-card">
+      <div class="icon-box">
+        <img src="./assets/6. Reservas.png" class="frame-image">
+      </div>
+      <span>RESERVAS</span>
+    </a>
+
+    <a href="./HUB/manutencao.html" class="menu-card full">
+      <div class="icon-box">
+        <img src="./assets/7. Manutenção.png" class="frame-image">
+      </div>
+      <span>MANUTENÇÃO</span>
+    </a>
+
+  </div>
+</section>
+
+  </main>
+
+<script>
+  const openMenu = document.getElementById('openMenu');
+  const sideMenu = document.getElementById('sideMenu');
+  const overlay = document.getElementById('overlay');
+
+  openMenu.addEventListener('click', () => {
+    sideMenu.classList.add('open');
+    overlay.classList.add('show');
+  });
+
+  overlay.addEventListener('click', () => {
+    sideMenu.classList.remove('open');
+    overlay.classList.remove('show');
+  });
+</script>
+
+</body>
+</html>

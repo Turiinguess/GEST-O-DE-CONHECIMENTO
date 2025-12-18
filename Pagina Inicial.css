@@ -1,0 +1,126 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #7b0f16; /* vinho Duo Gourmet */
+  height: 100vh;
+}
+
+.app-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.content {
+  width: 100%;
+  max-width: 360px;
+  padding: 24px;
+  text-align: center;
+}
+
+#rotating-text {
+  color: #f3d19c; 
+  font-size: 1.1rem;
+  margin-bottom: 48px;
+  min-height: 60px;
+  transition: opacity 0.4s ease;
+}
+
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+button {
+  background-color: #e2b873; 
+  border: none;
+  border-radius: 60px;
+  padding: 14px;
+  font-size: 1rem;
+  cursor: pointer;
+  color: #4a0c10;
+  font-weight: bold;
+}
+
+button:active {
+  opacity: 0.85;
+}
+
+.form-content {
+  background-color: transparent;
+}
+
+.form-title {
+  color: #f3d19c;
+  font-size: 1.1rem;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+input {
+  width: 100%;
+  padding: 14px 12px;
+  border-radius: 6px;
+  border: none;
+  font-size: 1rem;
+  color: #333; /* texto digitado */
+  background-color: #ffffff;
+}
+
+input::placeholder {
+  color: #999;
+}
+
+.checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 0.8rem;
+  color: #f3d19c;
+  margin-top: 8px;
+}
+
+.checkbox input {
+  margin-top: 3px;
+}
+
+.checkbox strong {
+  color: #e2b873;
+}
+
+form button {
+  margin-top: 16px;
+}
+
+.login-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.forgot-password {
+  display: block;
+  margin-top: 24px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.forgot-password:active {
+  opacity: 0.8;
+}

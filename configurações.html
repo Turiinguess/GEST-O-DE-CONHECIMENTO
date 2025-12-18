@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Configurações - GC</title>
+  <link rel="stylesheet" href="./configuracoes.css">
+</head>
+<body>
+
+  <!-- Topo -->
+  <header class="top-bar">
+    <div class="hamburger" id="openMenu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <h1>Configurações</h1>
+  </header>
+
+  <!-- Overlay -->
+  <div class="overlay" id="overlay"></div>
+
+  <!-- Menu lateral (SEM ALTERAÇÃO) -->
+  <nav class="side-menu" id="sideMenu">
+    <button class="menu-item" onclick="setActive(this)">
+      <a href="./home.html"><img src="./assets/house.png" class="frame-image"></a>
+    </button>
+    <button class="menu-item" onclick="setActive(this)">
+      <a href="./hub do conhecimento.html"><img src="./assets/white-book.png" class="frame-image"></a>
+    </button>
+    <button class="menu-item active" onclick="setActive(this)">
+      <a href="./configurações.html"><img src="./assets/big-gear.png" class="frame-image"></a>
+    </button>
+
+    <button class="menu-item logout">
+      <a href="./index.html"><img src="./assets/exit-door.png" class="frame-image"></a>
+    </button>
+  </nav>
+
+  <!-- Conteúdo -->
+  <main class="settings">
+
+    <section class="settings-group">
+      <h2>Conta</h2>
+
+      <button class="settings-item">
+        <div class="left">
+          <div class="icon">👤</div>
+          <span>Perfil do usuário</span>
+        </div>
+        <div class="arrow">›</div>
+      </button>
+
+      <button class="settings-item">
+        <div class="left">
+          <div class="icon">🔒</div>
+          <span>Alterar senha</span>
+        </div>
+        <div class="arrow">›</div>
+      </button>
+    </section>
+
+    <section class="settings-group">
+      <h2>Aplicativo</h2>
+
+      <button class="settings-item">
+        <div class="left">
+          <div class="icon">🌙</div>
+          <span>Modo escuro</span>
+        </div>
+        <div class="tag">Em breve</div>
+      </button>
+
+      <button class="settings-item">
+        <div class="left">
+          <div class="icon">🔔</div>
+          <span>Notificações</span>
+        </div>
+        <div class="arrow">›</div>
+      </button>
+    </section>
+
+    <section class="settings-group">
+      <h2>Sobre</h2>
+
+      <button class="settings-item">
+        <div class="left">
+          <div class="icon">ℹ️</div>
+          <span>Sobre o app</span>
+        </div>
+        <div class="arrow">›</div>
+      </button>
+    </section>
+
+  </main>
+
+  <!-- JS menu -->
+  <script>
+    const openMenu = document.getElementById('openMenu');
+    const sideMenu = document.getElementById('sideMenu');
+    const overlay = document.getElementById('overlay');
+
+    openMenu.addEventListener('click', () => {
+      sideMenu.classList.add('open');
+      overlay.classList.add('show');
+    });
+
+    overlay.addEventListener('click', () => {
+      sideMenu.classList.remove('open');
+      overlay.classList.remove('show');
+    });
+  </script>
+
+</body>
+</html>

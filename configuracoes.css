@@ -1,0 +1,165 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #7b0f16;
+  min-height: 100vh;
+}
+
+/* Topo */
+.top-bar {
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.top-bar h1 {
+  color: #e2b873;
+  font-size: 1.2rem;
+}
+
+.hamburger {
+  width: 28px;
+  cursor: pointer;
+}
+
+.hamburger span {
+  display: block;
+  height: 4px;
+  background-color: #e2b873;
+  margin-bottom: 5px;
+  border-radius: 2px;
+}
+
+/* Overlay */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+  z-index: 15;
+}
+
+.overlay.show {
+  opacity: 1;
+  pointer-events: all;
+}
+
+/* Menu lateral (mesmo comportamento) */
+.side-menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 90px;
+  height: 100vh;
+  background-color: #5a0c11;
+  padding-top: 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transform: translateX(-100%);
+  transition: transform 0.3s ease;
+  z-index: 20;
+}
+
+.side-menu.open {
+  transform: translateX(0);
+}
+
+.menu-item {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 24px;
+  border-radius: 14px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.menu-item.active {
+  background-color: #e2b873;
+}
+
+.menu-item.logout {
+  margin-top: auto;
+  margin-bottom: 24px;
+}
+
+.frame-image {
+  width: 70%;
+  height: 70%;
+  object-fit: contain;
+}
+
+/* Conteúdo */
+.settings {
+  padding: 16px;
+}
+
+/* Grupos */
+.settings-group {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 20px;
+}
+
+.settings-group h2 {
+  color: #7b0f16;
+  font-size: 0.9rem;
+  margin-bottom: 12px;
+}
+
+/* Itens */
+.settings-item {
+  width: 100%;
+  background: #f6f6f6;
+  border: none;
+  border-radius: 12px;
+  padding: 14px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.settings-item:last-child {
+  margin-bottom: 0;
+}
+
+.settings-item .left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.settings-item .icon {
+  font-size: 1.2rem;
+}
+
+.settings-item span {
+  color: #5a0c11;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.arrow {
+  color: #999;
+  font-size: 1.2rem;
+}
+
+.tag {
+  font-size: 0.7rem;
+  color: #e2b873;
+  background: #5a0c11;
+  padding: 4px 8px;
+  border-radius: 10px;
+}

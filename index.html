@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Gestão de Conhecimento</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="./Pagina Inicial.css" />
+</head>
+<body>
+
+  <main class="app-container">
+    <div class="content">
+
+      <p id="rotating-text">
+        Aprenda tudo sobre a sua empresa aqui
+      </p>
+
+      <div class="buttons">
+        
+        <a href="./cadastro.html"><button type="submit">Quero me inscrever</button></a>
+        <a href="./login.html" class="btn"><button type="submit">Já sou cadastrado</button></a>
+    </div>
+
+    </div>
+  </main>
+
+  <script>
+    const texts = [
+      "Aprenda tudo sobre a sua empresa aqui",
+      "Em nosso aplicativo, todo o conhecimento que você precisa fica na palma da sua mão",
+      "Esteja por dentro de tudo"
+    ];
+
+    let index = 0;
+    const textElement = document.getElementById("rotating-text");
+
+    setInterval(() => {
+      index = (index + 1) % texts.length;
+      textElement.textContent = texts[index];
+    }, 4000);
+
+    function goToRegister() {
+      window.location.href = "cadastro.html";
+    }
+
+    function goToLogin() {
+      window.location.href = "login.html";
+    }
+  </script>
+
+</body>
+</html>
